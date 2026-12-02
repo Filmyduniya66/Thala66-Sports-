@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>THALA66 | SPORTS</title>
+  <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* 100% फुल स्क्रीन - किसी भी मोबाइल में स्क्रॉल या बाहर नहीं जाएगा */
+        html, body {
+            width: 100%;
+            height: 100%;
+            height: 100dvh;
+            overflow: hidden;
+            background-color: #fff9e6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            height: 100%;
+            height: 100dvh;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: #fff9e6;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(90deg, #d60000 0%, #ff8c00 50%, #ffd000 100%);
+            padding: 14px 10px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+
+        .header h1 {
+            font-size: clamp(20px, 5.5vw, 24px);
+            font-weight: 900;
+            letter-spacing: 1px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        .cyan { color: #00e5ff; }
+        .yellow { color: #ffeb3b; }
+
+        /* MIDDLE CONTENT */
+        .content {
+            flex: 1;
+            padding: 10px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            gap: 8px;
+        }
+
+        .backup-title {
+            color: #b70000;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        /* TOP PILL BUTTONS */
+        .top-btn-row {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .tg-pill-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: linear-gradient(180deg, #0099ff 0%, #0077dd 100%);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 8px;
+            border-radius: 50px;
+            font-size: 13.5px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 10px rgba(0, 119, 221, 0.35);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .tg-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            background: #ffffff;
+            border-radius: 50%;
+            color: #0088cc;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        /* BIG CARDS */
+        .btn-card {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            padding: 11px 10px;
+            border-radius: 12px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .btn-green { background: linear-gradient(90deg, #00b09b 0%, #96c93d 100%); }
+        .btn-red { background: linear-gradient(90deg, #ff416c 0%, #ff4b2b 100%); }
+        .btn-orange { background: linear-gradient(90deg, #f7971e 0%, #ffd200 100%); }
+        .btn-purple { background: linear-gradient(90deg, #8a2387 0%, #e94057 50%, #f27121 100%); }
+
+        /* TAGS BOX (BLANK SPACE FILLER) */
+        .tags-box {
+            background: #ffffff;
+            border: 1.5px dashed #d97706;
+            border-radius: 10px;
+            padding: 8px 10px;
+            text-align: center;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .tags-heading {
+            font-size: 11px;
+            font-weight: 900;
+            color: #b45309;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .tags-content {
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #475569;
+            line-height: 1.4;
+            word-spacing: 1px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: linear-gradient(90deg, #ffd000 0%, #ff8c00 50%, #d60000 100%);
+            padding: 12px 10px;
+            text-align: center;
+            box-shadow: 0 -3px 8px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+
+        .footer h2 {
+            font-size: clamp(17px, 4.8vw, 20px);
+            font-weight: 900;
+            letter-spacing: 1px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+    </style>
+ </head>
+ <body>
+  <div class="container">
+   <!-- HEADER -->
+   <header class="header">
+    <h1>THALA66<span class="cyan">.WEB</span><span class="yellow">.WEB</span></h1>
+   </header>
+   <!-- CONTENT AREA -->
+   <main class="content">
+    <div class="backup-title">THALA66 SPORTS TV</div>
+    <!-- TOP PILL BUTTONS -->
+    <div class="top-btn-row">
+     <a href="https://t.me/filmyduniya66ORG" target="_blank" class="tg-pill-btn"> <span class="tg-icon">✈</span> CHANNEL </a> <a href="https://t.me/filmyduniya66ORG" target="_blank" class="tg-pill-btn"> <span class="tg-icon">✈</span> GROUP </a>
+    </div>
+    <!-- BIG BUTTONS -->
+    <a href="https://tv4wav2.pages.dev?https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835" target="_blank" class="btn-card btn-green"> <span class="tg-icon">✈</span> IND VS PAK MATCHES LIVE MATCH </a> <a href="M1" target="_blank" class="btn-card btn-red"> <span class="tg-icon">✈</span> IND VS PAK M2</a> <a href="M2" target="_blank" class="btn-card btn-orange"> <span class="tg-icon">✈</span> IND VS PAK M3</a> <a href="M3" target="_blank" class="btn-card btn-purple"> <span class="tg-icon">✈</span> IND VS PAK M4</a> <!-- TAGS BOX (ब्लैंक स्पेस की जगह) -->
+    <div class="tags-box">
+     <div class="tags-heading">⚡THALA66 SPORTS⚡</div>
+     <div class="tags-content">Thala66 • Thala66 • Thala66 • Sports • WapTv • Thal66 • wapkizs.com • wapka.site • pages.dev • Working Live Tv • Free Live Tv • Cricket Tv channel • Sports Tv Channel • Live cricket Match • T20 T10 ODI TEST MATCH LIVE</div>
+    </div>
+   </main>
+   <!-- FOOTER -->
+   <footer class="footer">
+    <h2>THALA66<span class="cyan">.WEB</span><span class="yellow">.DEV</span></h2>
+   </footer>
+  </div>
+ </body>
+</html>
